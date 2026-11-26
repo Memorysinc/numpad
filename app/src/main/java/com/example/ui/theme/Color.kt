@@ -1,0 +1,40 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light Palette - Tactile Porcelain & Cobalt Precision
+val PorcelainCanvas = Color(0xFFF6F7FA)
+val PureWhiteSurface = Color(0xFFFFFFFF)
+val SoftElevatedSurface = Color(0xFFEDF0F5)
+val InkPrimary = Color(0xFF101318)
+val InkSecondary = Color(0xFF566070)
+val InkSubtle = Color(0xFF8A94A6)
+val CobaltPrimary = Color(0xFF2563EB)
+val CobaltContainer = Color(0xFFE6EEFF)
+val OnCobaltContainer = Color(0xFF0F2D75)
+val EmeraldActive = Color(0xFF10B981)
+val EmeraldContainer = Color(0xFFD1FAE5)
+val AmberMoreThanHalf = Color(0xFFD97706)
+val AmberContainer = Color(0xFFFEF3C7)
+val LightBorder = Color(0xFFE2E7F0)
+val KeyShadowLight = Color(0x1C0F172A)
+val KeyPressedLight = Color(0xFFE9EDF4)
+
+// Dark Palette - Obsidian Tactile
+val ObsidianCanvas = Color(0xFF0C1016)
+val ObsidianSurface = Color(0xFF151B24)
+val ObsidianElevated = Color(0xFF1E2633)
+val DarkInkPrimary = Color(0xFFF8FAFC)
+val DarkInkSecondary = Color(0xFF94A3B8)
+val DarkInkSubtle = Color(0xFF64748B)
+val CobaltDarkPrimary = Color(0xFF60A5FA)
+val CobaltDarkContainer = Color(0xFF172B4D)
+val OnCobaltDarkContainer = Color(0xFFDBEAFE)
+val EmeraldDarkActive = Color(0xFF34D399)
+val EmeraldDarkContainer = Color(0xFF064E3B)
+val AmberDarkMore = Color(0xFFFBBF24)
+val AmberDarkContainer = Color(0xFF451A03)
+val DarkBorder = Color(0xFF263142)
+val KeySurfaceDark = Color(0xFF1B2330)
+val KeyPressedDark = Color(0xFF283447)
+val KeyShadowDark = Color(0x66000000)

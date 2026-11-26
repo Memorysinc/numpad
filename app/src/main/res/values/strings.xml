@@ -1,0 +1,85 @@
+<resources>
+    <string name="app_name">NumPad</string>
+    <string name="ime_name">NumPad Teclado Numérico</string>
+    <string name="ime_subtype_numeric">Teclado Numérico</string>
+
+    <!-- Header & Navigation -->
+    <string name="header_subtitle">Teclado numérico ajustable</string>
+    <string name="cd_open_settings">Abrir configuración del teclado</string>
+    <string name="cd_open_system_setup">Configurar teclado del sistema</string>
+    <string name="cd_copy_text">Copiar número</string>
+    <string name="cd_clear_text">Borrar todo</string>
+    <string name="cd_backspace">Borrar dígito</string>
+    <string name="cd_done_action">Confirmar o aceptar</string>
+    <string name="cd_drag_resize_handle">Arrastra hacia arriba o abajo para cambiar la altura del teclado</string>
+    <string name="cd_decrease_height">Reducir altura</string>
+    <string name="cd_increase_height">Aumentar altura</string>
+    <string name="cd_switch_keyboard">Cambiar teclado</string>
+
+    <!-- Height Zones & Indicators -->
+    <string name="zone_less_than_half">Menos de la mitad</string>
+    <string name="zone_exact_half">Mitad de pantalla</string>
+    <string name="zone_more_than_half">Más de la mitad</string>
+    <string name="midpoint_marker_label">50% · Mitad</string>
+    <string name="height_percent_format">%1$d%%</string>
+    <string name="height_status_format">%1$d%% · %2$s</string>
+    <string name="drag_hint">Arrastra la barra para ajustar altura</string>
+    <string name="display_placeholder">Toca el teclado numérico…</string>
+    <string name="copied_snackbar">Copiado al portapapeles</string>
+    <string name="done_snackbar">Entrada confirmada: %1$s</string>
+
+    <!-- Presets -->
+    <string name="preset_compact">35%</string>
+    <string name="preset_compact_desc">Compacto</string>
+    <string name="preset_half">50%</string>
+    <string name="preset_half_desc">Mitad</string>
+    <string name="preset_large">65%</string>
+    <string name="preset_large_desc">Más de la mitad</string>
+    <string name="preset_max">75%</string>
+    <string name="preset_max_desc">Máximo</string>
+
+    <!-- Settings Sheet -->
+    <string name="settings_title">Personalizar teclado</string>
+    <string name="settings_height_section">Tamaño en pantalla</string>
+    <string name="settings_height_range_min">28% (Menos)</string>
+    <string name="settings_height_range_mid">50%</string>
+    <string name="settings_height_range_max">75% (Más)</string>
+    <string name="settings_appearance_section">Estilo y teclas</string>
+    <string name="settings_show_letters">Mostrar letras (ABC, DEF…)</string>
+    <string name="settings_show_letters_desc">Subtítulos clásicos debajo de cada número</string>
+    <string name="settings_haptic">Vibración táctil</string>
+    <string name="settings_haptic_desc">Respuesta suave al tocar cada tecla</string>
+    <string name="settings_bottom_row_title">Teclas de la fila inferior</string>
+    <string name="settings_bottom_phone">Teléfono (* / #)</string>
+    <string name="settings_bottom_decimal">Decimal (. / ,)</string>
+    <string name="settings_theme_title">Tema del teclado</string>
+    <string name="settings_theme_light">Claro</string>
+    <string name="settings_theme_dark">Oscuro</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_long_press_hint">Mantén pulsado 0 para escribir +</string>
+
+    <!-- System IME Setup Sheet -->
+    <string name="ime_setup_title">Usar como teclado del sistema</string>
+    <string name="ime_setup_subtitle">Activa NumPad para escribir con este teclado numérico ajustable en cualquier aplicación.</string>
+    <string name="ime_step_1_title">1. Activar NumPad en Android</string>
+    <string name="ime_step_1_desc">Habilita NumPad en la lista de teclados en pantalla.</string>
+    <string name="ime_step_1_action">Abrir ajustes</string>
+    <string name="ime_step_2_title">2. Seleccionar NumPad</string>
+    <string name="ime_step_2_desc">Elígelo como tu teclado activo actual.</string>
+    <string name="ime_step_2_action">Elegir teclado</string>
+    <string name="ime_status_active">Activo</string>
+    <string name="ime_status_enabled">Activado</string>
+    <string name="ime_status_pending">Pendiente</string>
+    <string name="ime_test_field_label">Prueba el teclado del sistema aquí</string>
+    <string name="ime_test_field_placeholder">Toca aquí para abrir el teclado activo…</string>
+    <string name="ime_badge_ready">Teclado activo</string>
+    <string name="ime_badge_setup">Activar</string>
+
+    <!-- Key Accessibility -->
+    <string name="cd_key_digit">Tecla %1$s</string>
+    <string name="cd_key_zero">Tecla 0, mantén pulsado para signo más</string>
+    <string name="cd_key_star">Asterisco</string>
+    <string name="cd_key_hash">Almohadilla</string>
+    <string name="cd_key_dot">Punto decimal</string>
+    <string name="cd_key_comma">Coma</string>
+</resources>

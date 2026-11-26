@@ -1,0 +1,6 @@
+{
+  "name": "NumPad",
+  "description": "Teclado numérico minimalista y personalizable con ajuste libre de altura en pantalla, desde menos hasta más de la mitad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
