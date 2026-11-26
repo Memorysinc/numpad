@@ -75,7 +75,7 @@ Olvídate de instalar Android Studio, configurar SDKs ni compilar código fuente
 <table>
   <tr>
     <td align="center"><b>Guía de Activación en 2 Pasos</b><br/><sub>Verificación en vivo de estado activo</sub><br/><img src="docs/screenshots/07_activar_sistema.png" width="250" alt="Activación del Teclado del Sistema"/></td>
-    <td align="center"><b>Teclado del Sistema (`IME`) en Acción</b><br/><sub>Con cambio rápido 🌐 y ajuste − / +</sub><br/><img src="docs/screenshots/08_teclado_sistema_ime.png" width="250" alt="Teclado del Sistema IME"/></td>
+    <td align="center"><b>Teclado del Sistema (IME) en Acción</b><br/><sub>Con cambio rápido 🌐 y ajuste − / +</sub><br/><img src="docs/screenshots/08_teclado_sistema_ime.png" width="250" alt="Teclado del Sistema IME"/></td>
   </tr>
 </table>
 
